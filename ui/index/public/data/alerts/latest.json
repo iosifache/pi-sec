@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T06:37:30.866293847Z",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T14:41:14.386311989Z",
   "definitions": {
     "broken_trust_link_surface_critical": {
       "id": "broken_trust_link_surface_critical",
@@ -496,6 +496,12 @@
         "single_maintainer"
       ]
     },
+    "@agimon-ai/po-infinite-canvas": {
+      "alert_ids": [
+        "missing_github_repository_metadata",
+        "single_maintainer"
+      ]
+    },
     "@agimon-ai/po-log": {
       "alert_ids": [
         "missing_github_repository_metadata",
@@ -742,6 +748,17 @@
         "single_maintainer"
       ]
     },
+    "@agntn/hashes": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "low_owner_reputation_medium",
+        "new_owner_account_medium",
+        "low_watches",
+        "download_spike_high",
+        "download_spike_critical"
+      ]
+    },
     "@agntn/web": {
       "alert_ids": [
         "very_new_package_medium",
@@ -754,12 +771,9 @@
     },
     "@akagilnc/pi-workflow-roles": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "no_releases",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "@alasano/pi-linear": {
@@ -770,10 +784,7 @@
     },
     "@aliou/pi-guardrails": {
       "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
+        "single_maintainer"
       ]
     },
     "@aliou/pi-processes": {
@@ -923,19 +934,18 @@
     "@astrofoundry/pi-astro": {
       "alert_ids": [
         "missing_github_repository_metadata",
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
+        "single_maintainer"
       ]
     },
     "@astrosheep/keiyaku": {
       "alert_ids": [
+        "very_new_package_high",
         "single_maintainer",
         "no_releases",
         "low_stars_medium",
         "low_forks_low",
-        "low_watches"
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "@astrosheep/square": {
@@ -951,11 +961,14 @@
     },
     "@autotelic/joggle": {
       "alert_ids": [
+        "very_new_package_high",
         "very_new_repository_medium",
         "low_owner_reputation_low",
         "low_stars_low",
         "low_forks_low",
-        "low_watches"
+        "low_watches",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "@awebai/oats-pi": {
@@ -982,7 +995,19 @@
       "alert_ids": [
         "very_new_package_medium",
         "single_maintainer",
-        "no_releases"
+        "no_releases",
+        "download_spike_critical"
+      ]
+    },
+    "@bismawy/pi-arnative": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_owner_reputation_low",
+        "low_stars_low",
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "@bopstack/pi-codegraph": {
@@ -1003,12 +1028,9 @@
     },
     "@braintrust/pi-extension": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_stars_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "@brglng/pi-bailian": {
@@ -1031,14 +1053,12 @@
     },
     "@capdiem/pi-todo": {
       "alert_ids": [
-        "very_new_package_medium",
         "single_maintainer",
         "tiny_commit_history_low",
         "no_releases",
         "low_stars_low",
         "low_forks_low",
-        "low_watches",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "@celljs/ta-3d": {
@@ -1060,6 +1080,12 @@
       ]
     },
     "@celljs/ta-bots": {
+      "alert_ids": [
+        "missing_github_repository_metadata",
+        "single_maintainer"
+      ]
+    },
+    "@celljs/ta-boundaries": {
       "alert_ids": [
         "missing_github_repository_metadata",
         "single_maintainer"
@@ -1101,6 +1127,12 @@
         "single_maintainer"
       ]
     },
+    "@celljs/ta-feedback": {
+      "alert_ids": [
+        "missing_github_repository_metadata",
+        "single_maintainer"
+      ]
+    },
     "@celljs/ta-games": {
       "alert_ids": [
         "missing_github_repository_metadata",
@@ -1108,6 +1140,12 @@
       ]
     },
     "@celljs/ta-glance": {
+      "alert_ids": [
+        "missing_github_repository_metadata",
+        "single_maintainer"
+      ]
+    },
+    "@celljs/ta-goals": {
       "alert_ids": [
         "missing_github_repository_metadata",
         "single_maintainer"
@@ -1179,6 +1217,12 @@
         "single_maintainer"
       ]
     },
+    "@celljs/ta-secrets": {
+      "alert_ids": [
+        "missing_github_repository_metadata",
+        "single_maintainer"
+      ]
+    },
     "@celljs/ta-share": {
       "alert_ids": [
         "missing_github_repository_metadata",
@@ -1239,23 +1283,23 @@
     },
     "@chankov/agent-fleet": {
       "alert_ids": [
+        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_medium",
         "low_watches",
-        "low_owner_track_record_medium"
+        "low_owner_track_record_medium",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
-    "@chen_hu_hu/pi-qq": {
+    "@clawdbuilder/jig": {
       "alert_ids": [
         "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
-        "low_owner_reputation_medium",
-        "low_stars_medium",
-        "low_forks_low",
+        "low_stars_low",
         "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "download_spike_high"
       ]
     },
     "@clawdbuilder/jig-bedrock": {
@@ -1272,16 +1316,18 @@
     },
     "@cmo-so/skills": {
       "alert_ids": [
+        "missing_github_repository_metadata",
         "very_new_package_high",
-        "very_new_repository_medium",
-        "low_owner_reputation_high",
-        "new_owner_account_medium",
-        "no_releases",
-        "low_forks_low",
-        "low_watches",
-        "low_owner_track_record_medium",
         "download_spike_high",
         "download_spike_critical"
+      ]
+    },
+    "@codemem/pi-extension": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "@companion-ai/feynman": {
@@ -1291,13 +1337,6 @@
         "low_owner_track_record_medium",
         "download_spike_high",
         "download_spike_critical"
-      ]
-    },
-    "@computesdk/pi-loops": {
-      "alert_ids": [
-        "missing_github_repository_metadata",
-        "very_new_package_high",
-        "download_spike_high"
       ]
     },
     "@cortexkit/pi-anthropic-auth": {
@@ -1336,16 +1375,6 @@
         "download_spike_critical"
       ]
     },
-    "@czottmann/pi-zai-api": {
-      "alert_ids": [
-        "single_maintainer",
-        "tiny_commit_history_medium",
-        "no_releases",
-        "low_stars_low",
-        "low_forks_low",
-        "low_watches"
-      ]
-    },
     "@d3ara1n/pi-context-include": {
       "alert_ids": [
         "very_new_package_medium",
@@ -1364,13 +1393,30 @@
         "download_spike_critical"
       ]
     },
+    "@davideasden/pi-undo": {
+      "alert_ids": [
+        "single_maintainer",
+        "low_owner_reputation_high",
+        "no_releases",
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches"
+      ]
+    },
+    "@deathbeam/pi-delegate": {
+      "alert_ids": [
+        "very_new_repository_medium",
+        "single_maintainer",
+        "no_releases",
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches"
+      ]
+    },
     "@devflow-tools/claude-code-plugin": {
       "alert_ids": [
         "missing_github_repository_metadata",
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
+        "single_maintainer"
       ]
     },
     "@dietrichgebert/ponytail": {
@@ -1381,11 +1427,15 @@
         "download_spike_critical"
       ]
     },
-    "@emiliosp/pi-maestro": {
+    "@ellieyujin/pi-reopen": {
       "alert_ids": [
-        "missing_github_repository_metadata",
         "very_new_package_high",
+        "very_new_repository_medium",
         "single_maintainer",
+        "low_owner_reputation_high",
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches",
         "download_spike_high"
       ]
     },
@@ -1456,8 +1506,49 @@
         "download_spike_critical"
       ]
     },
+    "@foliox/transparent-compact-pi": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_owner_reputation_high",
+        "low_watches",
+        "download_spike_high"
+      ]
+    },
+    "@french-castle/jev-code": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_watches",
+        "download_spike_high"
+      ]
+    },
     "@fro.bot/systematic": {
       "alert_ids": [
+        "very_new_package_high",
+        "low_watches",
+        "download_spike_high",
+        "download_spike_critical"
+      ]
+    },
+    "@gang-of-beads/pi-multi-account": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "low_owner_reputation_medium",
+        "new_owner_account_medium",
+        "low_stars_low",
+        "low_watches",
+        "download_spike_high"
+      ]
+    },
+    "@gang-of-beads/pi-web": {
+      "alert_ids": [
+        "single_maintainer",
+        "low_owner_reputation_medium",
+        "new_owner_account_medium",
         "low_watches"
       ]
     },
@@ -1485,25 +1576,19 @@
     },
     "@geohar/pi-cribsheet": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_low",
         "low_stars_low",
         "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "@geohar/pi-mcp-combiner": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_low",
         "no_releases",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "@geohar/un-bien": {
@@ -1523,10 +1608,34 @@
         "download_spike_critical"
       ]
     },
+    "@giladbarnea/pi-custom-footer": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_stars_medium",
+        "low_forks_low",
+        "low_watches",
+        "download_spike_high"
+      ]
+    },
     "@giladbarnea/pi-simple-team": {
       "alert_ids": [
         "single_maintainer",
         "low_watches"
+      ]
+    },
+    "@gjermundgaraba/pi-mcp-bleeding-edge": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_high",
+        "single_maintainer",
+        "tiny_commit_history_low",
+        "no_releases",
+        "low_stars_medium",
+        "low_forks_low",
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "@gotgenes/pi-anthropic-auth": {
@@ -1557,10 +1666,9 @@
     },
     "@gtrabanco/pi-agentic-workflow": {
       "alert_ids": [
-        "very_new_package_high",
+        "very_new_package_medium",
         "single_maintainer",
         "low_watches",
-        "download_spike_high",
         "download_spike_critical"
       ]
     },
@@ -1575,18 +1683,6 @@
       ]
     },
     "@gyoungwe/pi-analysis": {
-      "alert_ids": [
-        "very_new_package_medium",
-        "very_new_repository_medium",
-        "single_maintainer",
-        "low_owner_reputation_medium",
-        "low_stars_medium",
-        "low_forks_low",
-        "low_watches",
-        "download_spike_critical"
-      ]
-    },
-    "@gyoungwe/pi-connectors": {
       "alert_ids": [
         "very_new_package_medium",
         "very_new_repository_medium",
@@ -1682,7 +1778,7 @@
         "low_watches"
       ]
     },
-    "@henryqw/pi-config-store": {
+    "@henryqw/pi-pr": {
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
@@ -1691,22 +1787,14 @@
         "download_spike_high"
       ]
     },
-    "@henryqw/pi-task-models": {
+    "@herbertgao/pi-cc-extensions": {
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
-        "no_releases",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
-    "@herbertgao/pi-cc-extensions": {
-      "alert_ids": [
-        "single_maintainer",
         "low_owner_reputation_medium",
         "low_forks_low",
-        "low_watches"
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "@herbertgao/pi-extensions": {
@@ -1772,13 +1860,15 @@
     },
     "@injaneity/pi-computer-use": {
       "alert_ids": [
-        "very_new_package_medium",
         "single_maintainer"
       ]
     },
     "@introspection-ai/operator": {
       "alert_ids": [
-        "missing_github_repository_metadata"
+        "missing_github_repository_metadata",
+        "very_new_package_high",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "@jademind/pi-telemetry": {
@@ -1791,10 +1881,7 @@
     },
     "@jmfederico/pi-web": {
       "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
+        "single_maintainer"
       ]
     },
     "@juicesharp/rpiv-advisor": {
@@ -1847,16 +1934,6 @@
         "download_spike_critical"
       ]
     },
-    "@juicesharp/rpiv-pi": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "no_releases",
-        "low_owner_track_record_low",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
     "@juicesharp/rpiv-todo": {
       "alert_ids": [
         "very_new_package_high",
@@ -1885,6 +1962,18 @@
         "low_owner_track_record_low",
         "download_spike_high",
         "download_spike_critical"
+      ]
+    },
+    "@justjoshn/pi-pstack-v2": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_owner_reputation_medium",
+        "no_releases",
+        "low_forks_low",
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "@jwilger/pi-development-system": {
@@ -1923,22 +2012,16 @@
         "download_spike_critical"
       ]
     },
-    "@krtclcdy/tersio": {
-      "alert_ids": [
-        "very_new_package_high",
-        "very_new_repository_medium",
-        "single_maintainer",
-        "low_watches",
-        "download_spike_high"
-      ]
-    },
     "@kvidzibo/pi-delegate": {
       "alert_ids": [
+        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_low",
         "no_releases",
         "low_stars_medium",
-        "low_forks_low"
+        "low_forks_low",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "@langchain/langsmith-pi-extension": {
@@ -1950,19 +2033,15 @@
     },
     "@langfuse/pi-observability-plugin": {
       "alert_ids": [
-        "very_new_package_medium",
         "tiny_commit_history_low",
         "low_watches"
       ]
     },
     "@llblab/pi-kit": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_stars_low",
-        "low_forks_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_forks_low"
       ]
     },
     "@llblab/pi-telegram": {
@@ -1973,17 +2052,17 @@
     "@lucid-agents/pi-xgate": {
       "alert_ids": [
         "missing_github_repository_metadata",
-        "single_maintainer"
+        "very_new_package_high",
+        "single_maintainer",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "@lwlee2608/pi-notify": {
       "alert_ids": [
-        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
-        "low_stars_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_stars_low"
       ]
     },
     "@maxiaochao/pi-toolkit": {
@@ -2000,24 +2079,30 @@
     },
     "@mrclrchtr/supi-code-intelligence": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
-        "low_watches",
-        "download_spike_high"
+        "low_watches"
       ]
     },
     "@mrclrchtr/supi-context": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
+      ]
+    },
+    "@mrclrchtr/supi-insights": {
+      "alert_ids": [
+        "single_maintainer",
+        "low_watches"
+      ]
+    },
+    "@mrclrchtr/supi-settings": {
+      "alert_ids": [
+        "single_maintainer",
+        "low_watches"
       ]
     },
     "@mu-crew/mu": {
       "alert_ids": [
-        "very_new_package_high",
         "very_new_repository_high",
         "single_maintainer",
         "low_owner_reputation_medium",
@@ -2025,9 +2110,7 @@
         "low_stars_low",
         "low_forks_low",
         "low_watches",
-        "low_owner_track_record_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_owner_track_record_low"
       ]
     },
     "@mutmutco/pi-plugin": {
@@ -2041,14 +2124,6 @@
       ]
     },
     "@narumitw/pi-btw": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
-    "@narumitw/pi-codex-compact": {
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
@@ -2103,19 +2178,9 @@
         "download_spike_critical"
       ]
     },
-    "@narumitw/pi-subagents": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high"
-      ]
-    },
     "@narumitw/pi-sync": {
       "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
+        "single_maintainer"
       ]
     },
     "@narumitw/pi-usage": {
@@ -2288,18 +2353,6 @@
         "low_owner_track_record_medium"
       ]
     },
-    "@oisin-ee/pi-tiers": {
-      "alert_ids": [
-        "very_new_repository_medium",
-        "single_maintainer",
-        "low_owner_reputation_medium",
-        "new_owner_account_medium",
-        "low_stars_low",
-        "low_forks_low",
-        "low_watches",
-        "low_owner_track_record_medium"
-      ]
-    },
     "@ollama/pi-web-search": {
       "alert_ids": [
         "missing_github_repository_metadata",
@@ -2328,23 +2381,20 @@
     },
     "@opengsd/gsd-core": {
       "alert_ids": [
-        "new_owner_account_medium"
+        "very_new_package_high",
+        "new_owner_account_medium",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "@oqtopus-team/pi-qcaleval": {
       "alert_ids": [
-        "very_new_package_high",
-        "package_repo_age_mismatch_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "package_repo_age_mismatch_low"
       ]
     },
     "@oqtopus-team/pi-qdash": {
       "alert_ids": [
-        "very_new_package_high",
-        "package_repo_age_mismatch_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "package_repo_age_mismatch_low"
       ]
     },
     "@outlit/pi": {
@@ -2395,6 +2445,14 @@
         "download_spike_critical"
       ]
     },
+    "@pi-unipi/notify": {
+      "alert_ids": [
+        "missing_github_repository_metadata",
+        "very_new_package_high",
+        "single_maintainer",
+        "download_spike_high"
+      ]
+    },
     "@piagent/platform": {
       "alert_ids": [
         "very_new_package_high",
@@ -2413,6 +2471,21 @@
         "low_stars_low",
         "low_watches",
         "download_spike_critical"
+      ]
+    },
+    "@pify/memory": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_owner_reputation_low",
+        "new_owner_account_medium",
+        "tiny_commit_history_low",
+        "no_releases",
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "@plannotator/pi-extension": {
@@ -2453,43 +2526,18 @@
         "download_spike_critical"
       ]
     },
-    "@ravshansbox/pi-anthropic": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "low_stars_low",
-        "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
-    "@ravshansbox/pi-statusline": {
-      "alert_ids": [
-        "very_new_package_high",
-        "very_new_repository_medium",
-        "single_maintainer",
-        "low_stars_medium",
-        "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
-    "@ravshansbox/pi-subagent": {
-      "alert_ids": [
-        "very_new_package_high",
-        "very_new_repository_medium",
-        "single_maintainer",
-        "low_stars_low",
-        "low_watches",
-        "download_spike_high"
-      ]
-    },
     "@remnic/plugin-pi": {
       "alert_ids": [
         "single_maintainer",
         "low_watches"
+      ]
+    },
+    "@restranger/repi-lib": {
+      "alert_ids": [
+        "missing_github_repository_metadata",
+        "very_new_package_high",
+        "single_maintainer",
+        "download_spike_high"
       ]
     },
     "@router-for-me/pi-cliproxyapi-provider": {
@@ -2524,32 +2572,15 @@
     },
     "@sassywares/skills": {
       "alert_ids": [
+        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
         "low_owner_reputation_high",
         "no_releases",
         "low_stars_low",
-        "low_watches"
-      ]
-    },
-    "@schovest/pi-goal": {
-      "alert_ids": [
-        "very_new_package_medium",
-        "single_maintainer",
-        "low_owner_reputation_high",
-        "new_owner_account_medium",
-        "no_releases",
-        "low_stars_low",
         "low_watches",
-        "low_owner_track_record_medium",
+        "download_spike_high",
         "download_spike_critical"
-      ]
-    },
-    "@scotthuang/agent-knock-knock-pi": {
-      "alert_ids": [
-        "single_maintainer",
-        "low_owner_reputation_low",
-        "low_watches"
       ]
     },
     "@selesai/code": {
@@ -2561,13 +2592,10 @@
     },
     "@smallwebco/tinypivot-mcp": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_medium",
         "low_watches",
-        "low_owner_track_record_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_owner_track_record_low"
       ]
     },
     "@spences10/pi-redact": {
@@ -2579,6 +2607,15 @@
         "download_spike_critical"
       ]
     },
+    "@sreetej510/pi-prompt-manager": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "low_owner_reputation_medium",
+        "low_watches",
+        "download_spike_high"
+      ]
+    },
     "@sting8k/pi-vcc": {
       "alert_ids": [
         "very_new_package_high",
@@ -2586,6 +2623,17 @@
         "low_watches",
         "download_spike_high",
         "download_spike_critical"
+      ]
+    },
+    "@suwenguang/pi-feishu-bridge": {
+      "alert_ids": [
+        "very_new_repository_high",
+        "single_maintainer",
+        "low_owner_reputation_medium",
+        "no_releases",
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches"
       ]
     },
     "@the-librarian/pi-extension": {
@@ -2609,16 +2657,11 @@
         "download_spike_critical"
       ]
     },
-    "@tianacloud/agent-skills": {
+    "@timmyjl12/pi-agy-bridge": {
       "alert_ids": [
+        "missing_github_repository_metadata",
         "very_new_package_high",
-        "very_new_repository_medium",
-        "low_owner_reputation_low",
-        "new_owner_account_high",
-        "no_releases",
-        "low_stars_medium",
-        "low_forks_low",
-        "low_watches",
+        "single_maintainer",
         "download_spike_high"
       ]
     },
@@ -2664,25 +2707,20 @@
     },
     "@trim21/personal-pi-extensions": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "no_releases",
         "low_stars_low",
         "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "@undefineds.co/models": {
       "alert_ids": [
-        "very_new_package_medium",
         "low_owner_reputation_medium",
         "no_license",
         "low_stars_medium",
         "low_forks_low",
-        "low_watches",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "@veai-ru/ai-agent": {
@@ -2696,19 +2734,12 @@
         "broken_trust_link_surface_critical"
       ]
     },
-    "@wakeshift/pi": {
+    "@vndv/pi-codegraph": {
       "alert_ids": [
-        "very_new_package_high",
-        "very_new_repository_medium",
+        "very_new_package_medium",
         "single_maintainer",
-        "low_owner_reputation_medium",
-        "new_owner_account_high",
-        "tiny_commit_history_low",
-        "low_stars_low",
-        "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "no_releases",
+        "low_watches"
       ]
     },
     "@workit-dev/pi": {
@@ -2740,6 +2771,22 @@
         "download_spike_critical"
       ]
     },
+    "@xynogen/pix-display": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "no_releases",
+        "download_spike_high"
+      ]
+    },
+    "@xynogen/pix-gate": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "no_releases",
+        "download_spike_high"
+      ]
+    },
     "@xynogen/pix-pretty": {
       "alert_ids": [
         "very_new_package_high",
@@ -2758,18 +2805,23 @@
         "download_spike_critical"
       ]
     },
-    "acstack": {
+    "@xynogen/pix-subagent": {
       "alert_ids": [
         "very_new_package_high",
+        "single_maintainer",
+        "no_releases",
+        "download_spike_high"
+      ]
+    },
+    "acstack": {
+      "alert_ids": [
         "single_maintainer",
         "low_owner_reputation_high",
         "no_releases",
         "low_stars_medium",
         "low_forks_low",
         "low_watches",
-        "low_owner_track_record_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_owner_track_record_low"
       ]
     },
     "agent-comms": {
@@ -2855,11 +2907,8 @@
     },
     "bestony-pi-preset": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "betterwright": {
@@ -2884,7 +2933,10 @@
     },
     "billion-context": {
       "alert_ids": [
-        "single_maintainer"
+        "very_new_package_high",
+        "single_maintainer",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "billion-context-pi": {
@@ -2894,25 +2946,12 @@
         "download_spike_critical"
       ]
     },
-    "bladebro": {
-      "alert_ids": [
-        "single_maintainer",
-        "low_owner_track_record_low"
-      ]
-    },
     "cc-safety-net": {
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
         "download_spike_high",
         "download_spike_critical"
-      ]
-    },
-    "claudexor": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high"
       ]
     },
     "confluence-cli": {
@@ -2980,6 +3019,18 @@
         "download_spike_critical"
       ]
     },
+    "gentle-shell-bridge": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_high",
+        "single_maintainer",
+        "low_owner_reputation_low",
+        "low_stars_medium",
+        "low_forks_low",
+        "low_watches",
+        "download_spike_high"
+      ]
+    },
     "glimpseui": {
       "alert_ids": [
         "missing_github_repository_metadata",
@@ -3043,46 +3094,40 @@
     },
     "latchkey": {
       "alert_ids": [
-        "very_new_package_high",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "layermap": {
       "alert_ids": [
+        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
         "low_owner_reputation_medium",
-        "low_watches"
-      ]
-    },
-    "mirror-mind": {
-      "alert_ids": [
-        "very_new_package_high",
-        "low_owner_reputation_low",
-        "new_owner_account_medium",
-        "low_owner_track_record_low",
-        "download_spike_high"
-      ]
-    },
-    "modern-web-guidance": {
-      "alert_ids": [
-        "missing_github_repository_metadata",
-        "very_new_package_high",
+        "low_watches",
         "download_spike_high",
         "download_spike_critical"
       ]
     },
-    "not-enough-retry": {
+    "mitsupi": {
       "alert_ids": [
-        "very_new_package_medium",
         "single_maintainer",
-        "low_owner_reputation_medium",
-        "tiny_commit_history_low",
-        "low_stars_low",
+        "no_releases",
+        "no_license"
+      ]
+    },
+    "modern-web-guidance": {
+      "alert_ids": [
+        "missing_github_repository_metadata"
+      ]
+    },
+    "nobrainer-tech-flow": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "low_owner_reputation_low",
         "low_watches",
-        "download_spike_critical"
+        "low_owner_track_record_low",
+        "download_spike_high"
       ]
     },
     "oh-my-agent-pi": {
@@ -3092,14 +3137,11 @@
     },
     "om-memory-system": {
       "alert_ids": [
-        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
         "low_stars_low",
         "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "omp-antigravity-acp-provider": {
@@ -3109,16 +3151,6 @@
         "single_maintainer",
         "low_owner_reputation_medium",
         "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
-    "open-codebase-index": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "low_owner_reputation_low",
-        "low_owner_track_record_low",
         "download_spike_high",
         "download_spike_critical"
       ]
@@ -3133,19 +3165,13 @@
         "download_spike_critical"
       ]
     },
-    "opencode-dev-framework": {
-      "alert_ids": [
-        "single_maintainer",
-        "low_owner_reputation_medium",
-        "low_stars_low",
-        "low_forks_low",
-        "low_watches"
-      ]
-    },
     "openlore": {
       "alert_ids": [
         "missing_github_repository_metadata",
-        "single_maintainer"
+        "very_new_package_high",
+        "single_maintainer",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "openwiki": {
@@ -3166,13 +3192,6 @@
         "low_watches"
       ]
     },
-    "pi-add-dir": {
-      "alert_ids": [
-        "single_maintainer",
-        "tiny_commit_history_low",
-        "low_watches"
-      ]
-    },
     "pi-advisor-flow": {
       "alert_ids": [
         "very_new_package_high",
@@ -3183,11 +3202,8 @@
     },
     "pi-agent-browser-native": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "pi-agent-ide": {
@@ -3196,13 +3212,8 @@
         "single_maintainer",
         "low_owner_reputation_low",
         "low_watches",
-        "download_spike_high"
-      ]
-    },
-    "pi-agents": {
-      "alert_ids": [
-        "very_new_package_high",
-        "download_spike_high"
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-aia-asf": {
@@ -3218,10 +3229,13 @@
     },
     "pi-alibaba-bailian": {
       "alert_ids": [
-        "missing_github_repository_metadata",
         "single_maintainer",
-        "broken_trust_link_surface_medium",
-        "broken_trust_link_surface_critical"
+        "low_owner_reputation_low",
+        "tiny_commit_history_high",
+        "no_releases",
+        "low_stars_medium",
+        "low_forks_low",
+        "low_watches"
       ]
     },
     "pi-alibaba-models": {
@@ -3265,6 +3279,15 @@
         "download_spike_critical"
       ]
     },
+    "pi-antigravity-bridge": {
+      "alert_ids": [
+        "very_new_repository_high",
+        "single_maintainer",
+        "tiny_commit_history_low",
+        "low_stars_low",
+        "low_watches"
+      ]
+    },
     "pi-ask-user": {
       "alert_ids": [
         "very_new_package_high",
@@ -3272,13 +3295,6 @@
         "low_watches",
         "download_spike_high",
         "download_spike_critical"
-      ]
-    },
-    "pi-autoresearch": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high"
       ]
     },
     "pi-background-tasks": {
@@ -3301,10 +3317,13 @@
     },
     "pi-better-goal": {
       "alert_ids": [
+        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_high",
         "new_owner_account_medium",
-        "low_watches"
+        "low_watches",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-better-harness": {
@@ -3338,26 +3357,35 @@
     },
     "pi-blackhole": {
       "alert_ids": [
-        "single_maintainer",
-        "no_releases"
-      ]
-    },
-    "pi-bookie": {
-      "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
-        "low_owner_reputation_low",
-        "low_stars_low",
-        "low_forks_low",
-        "low_watches",
+        "no_releases",
         "download_spike_high",
         "download_spike_critical"
       ]
     },
-    "pi-braid": {
+    "pi-bookie": {
       "alert_ids": [
         "single_maintainer",
-        "low_forks_low"
+        "low_owner_reputation_low",
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches"
+      ]
+    },
+    "pi-braid": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "low_forks_low",
+        "download_spike_high",
+        "download_spike_critical"
+      ]
+    },
+    "pi-bro": {
+      "alert_ids": [
+        "single_maintainer",
+        "low_watches"
       ]
     },
     "pi-browser-harness": {
@@ -3412,34 +3440,23 @@
     },
     "pi-cc-extensions": {
       "alert_ids": [
-        "single_maintainer",
-        "low_owner_reputation_low",
-        "low_watches",
-        "low_owner_track_record_low"
-      ]
-    },
-    "pi-cc-loop": {
-      "alert_ids": [
         "very_new_package_high",
-        "very_new_repository_medium",
         "single_maintainer",
         "low_owner_reputation_low",
-        "low_stars_medium",
-        "low_forks_low",
         "low_watches",
-        "download_spike_high"
+        "low_owner_track_record_low",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-cc-monitor": {
       "alert_ids": [
-        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
         "low_owner_reputation_low",
         "low_stars_medium",
         "low_forks_low",
-        "low_watches",
-        "download_spike_high"
+        "low_watches"
       ]
     },
     "pi-chrome": {
@@ -3447,16 +3464,14 @@
         "very_new_package_medium",
         "single_maintainer",
         "no_releases",
-        "low_watches"
+        "low_watches",
+        "download_spike_critical"
       ]
     },
     "pi-claude-bridge": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
-        "no_releases",
-        "download_spike_high",
-        "download_spike_critical"
+        "no_releases"
       ]
     },
     "pi-claude-code-ui": {
@@ -3477,13 +3492,18 @@
         "download_spike_critical"
       ]
     },
-    "pi-cliproxyapi-provider": {
+    "pi-claude-pro": {
       "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_high",
         "single_maintainer",
-        "low_watches"
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches",
+        "download_spike_high"
       ]
     },
-    "pi-cmux": {
+    "pi-cliproxyapi-provider": {
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
@@ -3499,19 +3519,6 @@
         "low_watches",
         "download_spike_high",
         "download_spike_critical"
-      ]
-    },
-    "pi-codebuddy-sdk": {
-      "alert_ids": [
-        "very_new_package_high",
-        "very_new_repository_medium",
-        "low_owner_reputation_medium",
-        "new_owner_account_high",
-        "no_releases",
-        "low_stars_low",
-        "low_watches",
-        "low_owner_track_record_low",
-        "download_spike_high"
       ]
     },
     "pi-codex-goal": {
@@ -3580,6 +3587,16 @@
         "download_spike_critical"
       ]
     },
+    "pi-comms": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_stars_medium",
+        "low_watches",
+        "download_spike_high"
+      ]
+    },
     "pi-context-view": {
       "alert_ids": [
         "very_new_package_high",
@@ -3593,7 +3610,6 @@
     "pi-coralbricks-provider": {
       "alert_ids": [
         "very_new_package_high",
-        "very_new_repository_medium",
         "low_owner_reputation_low",
         "no_releases",
         "low_stars_low",
@@ -3602,13 +3618,15 @@
         "download_spike_critical"
       ]
     },
-    "pi-cowboy": {
+    "pi-courier": {
       "alert_ids": [
-        "very_new_repository_medium",
+        "very_new_package_high",
         "single_maintainer",
-        "low_owner_reputation_high",
+        "low_owner_reputation_medium",
+        "no_releases",
         "low_watches",
-        "low_owner_track_record_low"
+        "low_owner_track_record_medium",
+        "download_spike_high"
       ]
     },
     "pi-crew": {
@@ -3631,14 +3649,11 @@
     },
     "pi-daddy": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_low",
         "low_stars_low",
         "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "pi-dashscope": {
@@ -3673,11 +3688,13 @@
     },
     "pi-delegation-policy": {
       "alert_ids": [
+        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_medium",
         "low_stars_low",
         "low_forks_low",
-        "low_watches"
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "pi-deltabox": {
@@ -3706,12 +3723,15 @@
     },
     "pi-dev-flow": {
       "alert_ids": [
+        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
         "low_owner_reputation_medium",
         "low_stars_medium",
         "low_forks_low",
-        "low_watches"
+        "low_watches",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-docparser": {
@@ -3736,17 +3756,6 @@
         "single_maintainer",
         "download_spike_high",
         "download_spike_critical"
-      ]
-    },
-    "pi-extensions": {
-      "alert_ids": [
-        "missing_github_repository_metadata",
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical",
-        "broken_trust_link_surface_medium",
-        "broken_trust_link_surface_critical"
       ]
     },
     "pi-fabric": {
@@ -3794,8 +3803,7 @@
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
+        "download_spike_high"
       ]
     },
     "pi-fusion": {
@@ -3810,53 +3818,37 @@
     },
     "pi-gauntlet": {
       "alert_ids": [
-        "single_maintainer",
-        "low_owner_track_record_low"
-      ]
-    },
-    "pi-goal-list-loop-audit": {
-      "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
-        "low_owner_reputation_low",
-        "low_watches",
-        "download_spike_high"
-      ]
-    },
-    "pi-goal-x": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
+        "low_owner_track_record_low",
         "download_spike_high",
         "download_spike_critical"
       ]
     },
-    "pi-goosedump": {
+    "pi-goal-x": {
       "alert_ids": [
-        "missing_github_repository_metadata",
         "single_maintainer"
-      ]
-    },
-    "pi-handoff": {
-      "alert_ids": [
-        "single_maintainer",
-        "tiny_commit_history_medium",
-        "low_watches"
       ]
     },
     "pi-harness-runtime": {
       "alert_ids": [
+        "very_new_package_high",
         "single_maintainer",
         "low_stars_low",
-        "low_watches"
+        "low_watches",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-hashline-edit-pro": {
       "alert_ids": [
+        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_low",
         "no_releases",
-        "low_watches"
+        "low_watches",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-herdr-agents": {
@@ -3869,9 +3861,12 @@
     },
     "pi-herdsman": {
       "alert_ids": [
+        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
-        "low_owner_reputation_low"
+        "low_owner_reputation_low",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-hermes-memory": {
@@ -3902,22 +3897,24 @@
     },
     "pi-interview": {
       "alert_ids": [
-        "very_new_package_high",
+        "very_new_package_medium",
         "single_maintainer",
         "low_watches",
-        "download_spike_high",
         "download_spike_critical"
       ]
     },
     "pi-jefferson": {
       "alert_ids": [
-        "very_new_repository_high",
+        "very_new_package_high",
+        "very_new_repository_medium",
         "single_maintainer",
         "tiny_commit_history_low",
         "low_stars_medium",
         "low_forks_low",
         "low_watches",
-        "low_owner_track_record_low"
+        "low_owner_track_record_low",
+        "download_spike_high",
+        "download_spike_critical"
       ]
     },
     "pi-jev-compaction": {
@@ -3926,6 +3923,13 @@
         "very_new_package_medium",
         "single_maintainer",
         "download_spike_critical"
+      ]
+    },
+    "pi-knowledge": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "download_spike_high"
       ]
     },
     "pi-landstrip": {
@@ -3982,7 +3986,6 @@
         "very_new_package_medium",
         "single_maintainer",
         "no_license",
-        "download_spike_critical",
         "broken_trust_link_surface_medium",
         "broken_trust_link_surface_critical"
       ]
@@ -4076,32 +4079,20 @@
     },
     "pi-open-tui": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_low",
         "no_releases",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
-    "pi-openai-codex-compat": {
+    "pi-openai-codex-fast": {
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_high",
+        "low_stars_low",
         "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
-    "pi-openrouter-session": {
-      "alert_ids": [
-        "very_new_package_medium",
-        "single_maintainer",
-        "tiny_commit_history_medium",
-        "low_watches",
-        "low_owner_track_record_low"
+        "download_spike_high"
       ]
     },
     "pi-optchat": {
@@ -4142,24 +4133,17 @@
     },
     "pi-pinata": {
       "alert_ids": [
+        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
         "low_stars_low",
-        "low_forks_low"
-      ]
-    },
-    "pi-polish": {
-      "alert_ids": [
-        "missing_github_repository_metadata",
-        "very_new_package_high",
-        "single_maintainer",
+        "low_forks_low",
         "download_spike_high"
       ]
     },
     "pi-posthorse": {
       "alert_ids": [
         "very_new_package_high",
-        "very_new_repository_medium",
         "single_maintainer",
         "download_spike_high",
         "download_spike_critical"
@@ -4198,27 +4182,10 @@
         "download_spike_critical"
       ]
     },
-    "pi-ptc-subagents": {
-      "alert_ids": [
-        "very_new_package_high",
-        "very_new_repository_medium",
-        "single_maintainer",
-        "low_owner_reputation_high",
-        "low_stars_low",
-        "low_forks_low",
-        "low_watches",
-        "low_owner_track_record_low",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
     "pi-quiver": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
-        "low_owner_track_record_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_owner_track_record_low"
       ]
     },
     "pi-qwen_dashscope": {
@@ -4273,16 +4240,6 @@
         "download_spike_critical"
       ]
     },
-    "pi-sessions": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "low_owner_reputation_medium",
-        "no_releases",
-        "download_spike_high",
-        "download_spike_critical"
-      ]
-    },
     "pi-simplify": {
       "alert_ids": [
         "single_maintainer",
@@ -4305,7 +4262,7 @@
     "pi-sleep-agent": {
       "alert_ids": [
         "very_new_package_high",
-        "very_new_repository_high",
+        "very_new_repository_medium",
         "single_maintainer",
         "low_forks_low",
         "low_watches",
@@ -4334,6 +4291,13 @@
         "download_spike_critical"
       ]
     },
+    "pi-starline": {
+      "alert_ids": [
+        "very_new_package_high",
+        "single_maintainer",
+        "download_spike_high"
+      ]
+    },
     "pi-straw-boss": {
       "alert_ids": [
         "very_new_repository_medium",
@@ -4351,18 +4315,24 @@
         "download_spike_critical"
       ]
     },
-    "pi-subagent-manager": {
-      "alert_ids": [
-        "very_new_repository_medium",
-        "single_maintainer"
-      ]
-    },
     "pi-subagents": {
       "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
         "download_spike_high",
         "download_spike_critical"
+      ]
+    },
+    "pi-subagents-hub": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "low_owner_reputation_high",
+        "no_releases",
+        "low_stars_medium",
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "pi-subdir-context": {
@@ -4374,10 +4344,7 @@
     },
     "pi-tidy": {
       "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "download_spike_high",
-        "download_spike_critical"
+        "single_maintainer"
       ]
     },
     "pi-token-speed": {
@@ -4404,16 +4371,13 @@
     },
     "pi-tuck": {
       "alert_ids": [
-        "very_new_package_high",
         "very_new_repository_medium",
         "single_maintainer",
         "low_owner_reputation_medium",
         "low_stars_low",
         "low_forks_low",
         "low_watches",
-        "low_owner_track_record_low",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_owner_track_record_low"
       ]
     },
     "pi-typesafe": {
@@ -4518,14 +4482,6 @@
         "download_spike_critical"
       ]
     },
-    "pi-zai-mcp": {
-      "alert_ids": [
-        "very_new_package_high",
-        "single_maintainer",
-        "low_watches",
-        "download_spike_high"
-      ]
-    },
     "pi-zentui": {
       "alert_ids": [
         "very_new_package_high",
@@ -4546,40 +4502,35 @@
         "download_spike_critical"
       ]
     },
-    "pi2dsh": {
-      "alert_ids": [
-        "very_new_package_medium",
-        "single_maintainer",
-        "low_watches",
-        "download_spike_critical"
-      ]
-    },
     "principal-pi-skills": {
       "alert_ids": [
-        "very_new_package_high",
         "single_maintainer",
         "low_owner_reputation_low",
         "low_stars_low",
         "low_forks_low",
-        "low_watches",
-        "download_spike_high",
-        "download_spike_critical"
+        "low_watches"
       ]
     },
     "projectops": {
       "alert_ids": [
-        "single_maintainer",
-        "low_watches",
-        "package_repo_age_mismatch_low"
-      ]
-    },
-    "soft-skills": {
-      "alert_ids": [
         "very_new_package_high",
         "single_maintainer",
-        "low_forks_low",
+        "low_watches",
+        "package_repo_age_mismatch_low",
         "download_spike_high",
         "download_spike_critical"
+      ]
+    },
+    "straw-boss-desk-profile": {
+      "alert_ids": [
+        "very_new_package_high",
+        "very_new_repository_medium",
+        "single_maintainer",
+        "no_releases",
+        "low_stars_low",
+        "low_forks_low",
+        "low_watches",
+        "download_spike_high"
       ]
     },
     "superpowers-zh": {
